@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "sourceRepository": "fiverocks-dev/text-vs-color",
+  "sourceCommit": "fee7c0c659d9d8755a292cd501c291e9832230fd",
+  "productionPath": "/",
+  "buildWorkflow": "Publish verified production web release",
+  "buildRunId": "50174262424",
+  "toolchain": "Node 24 / Vite",
+  "files": [
+    {
+      "path": "assets/index-BkY173cC.css",
+      "sha256": "cc3a58ea35a62da81f24373f344d13d397b5bf5a47a2a5ac3a259616ca32af4f"
+    },
+    {
+      "path": "assets/index-Cimsju6l.js",
+      "sha256": "9f86d4d071a26f691dc8a5cfc779768e15b05c1b05d1afd0f82b2fd0754d6dd8"
+    },
+    {
+      "path": "index.html",
+      "sha256": "8a4af6dbf84827375e32abf12dab47cea73c8fd7317a70f1212839857aaec6f7"
+    }
+  ]
+}
